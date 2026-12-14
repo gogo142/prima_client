@@ -6,7 +6,7 @@ export const products = [
   { id: 4, name: 'Blåbär ask', price: 1.2, category: 'frukt', image: '/images/products/blåbär.webp' },
   { id: 5, name: 'Cantaloupe melon', price: 1.9, category: 'frukt', image: '/images/products/melon.jpg' },
   { id: 6, name: 'Clementin', price: 1.1, category: 'frukt', image: '/images/products/clementin.jpg' },
-  { id: 7, name: 'Dadlar medjool 900g', price: 1.0, category: 'frukt', image: '/images/products/dates-med.webp' },
+  { id: 7, name: 'Dadlar medjool 900G', price: 1.0, category: 'frukt', image: '/images/products/dates-med.webp' },
   { id: 8, name: 'Druva grön', price: 2.6, category: 'frukt', image: '/images/products/druvor_g.jpg' },
   { id: 9, name: 'Druva grön kärnfri 500G', price: 1.4, category: 'frukt', image: '/images/products/vindruvor_fri.jpg' },
   { id: 10, name: 'Druva röd kärnfri 500G', price: 3.0, category: 'frukt', image: '/images/products/vindruvor_röd.webp' },
