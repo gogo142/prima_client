@@ -54,7 +54,6 @@ export default function CartPanel({ onCheckout }) {
 
   function change(item, direction) {
     const next = item.quantity + direction;
-    // PACK: lineKey instead of id
     if (next < 1) return removeItem(item.lineKey);
     updateQuantity(item.lineKey, next);
   }
@@ -70,23 +69,23 @@ export default function CartPanel({ onCheckout }) {
       ) : (
         <>
           <ul className="cart-list">
-            {/* PACK: key is the line key */}
+        
             {items.map((item) => (
               <li key={item.lineKey}>
                 <div className="cart-item-info">
                   <strong>{item.name}</strong>
                   <span>{fmt.format(item.price * item.quantity)}</span>
                 </div>
-                {/* PACK: the pack under the name */}
+          
                 <div className="cart-item-pack">
                   {item.packLabel} ({item.units} styck)
                 </div>
                 <div className="cart-item-controls">
                   <button onClick={() => change(item, -1)} aria-label={`Minska ${item.name}`}>−</button>
-                  {/* PACK: kolli lines say kolli */}
+            
                   <span>{item.quantity} {item.packId === 'kolli' ? 'kolli' : 'st'}</span>
                   <button onClick={() => change(item, 1)} aria-label={`Öka ${item.name}`}>+</button>
-                  {/* PACK: lineKey instead of id */}
+            
                   <button className="remove" onClick={() => removeItem(item.lineKey)}>Ta bort</button>
                 </div>
               </li>

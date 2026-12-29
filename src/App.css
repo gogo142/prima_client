@@ -2171,3 +2171,9 @@ margin-top: 48px;
   background-position: right 16px center;
   background-size: 12px 8px;
 }
+.add-btn.detail-add:disabled {
+  background: #2e7d32;
+  color: #fff;
+  opacity: 1;
+  cursor: default;
+}

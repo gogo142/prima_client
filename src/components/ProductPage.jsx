@@ -123,13 +123,10 @@ useLayoutEffect(() => {
 
           <button
             className="add-btn detail-add"
-            onClick={user ? handleAdd : onLogin}
+            onClick={user ? undefined : onLogin}
+            disabled={!!user}
           >
-            {!user
-              ? 'Lägg order'
-              : added
-                ? 'Tillagd ✓'
-                : `Lägg order · ${fmt.format(total)}`}
+            {!user ? 'Logga in' : `Totalt · ${fmt.format(total)}`}
           </button>
         </div>
       </div>

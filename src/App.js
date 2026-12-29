@@ -15,8 +15,6 @@ import { useAuth } from './context/AuthContext';
 import { api } from './api';
 import useReveal from './hooks/useReveal';
 import Footer from './components/Footer';
-import { CiCirclePlus } from "react-icons/ci";
-import { TbArrowBack } from "react-icons/tb";
 
 function App() {
   const { user } = useAuth();
