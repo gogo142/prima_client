@@ -368,7 +368,7 @@ section {
   text-decoration: none;
 }
 
-.icon-btn {
+.icon-btn, .icon-btn2 {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -380,6 +380,10 @@ section {
   font-size: 28px;
   line-height: 1;
   cursor: pointer;
+  margin-left: -70px;
+}
+.icon-btn2{
+  margin-right: 55px;
 }
 
 .icon-btn:hover {
@@ -590,6 +594,12 @@ color: #000;
     top: 50%;
     transform: translateY(-50%);
     color: #666;
+  }
+  .icon-btn{
+    margin-left: 170px;
+  }
+  .icon-btn2{
+    display: none;
   }
 }
 

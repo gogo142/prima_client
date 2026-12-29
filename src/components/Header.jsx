@@ -158,7 +158,7 @@ export default function Header({ onSearch, onLogin, onAccount, onAdmin, unseen, 
               )}
             </div>
             <button type="submit" className="search-submit" aria-label="Sök">
-              <IoSearchOutline />
+              <IoSearchOutline className='icon-btn2'/>
             </button>
           </form>
         )}
@@ -219,15 +219,6 @@ export default function Header({ onSearch, onLogin, onAccount, onAdmin, unseen, 
     <VscAccount />
   </button>
 )}
-
-        <button
-          className="icon-btn cart-icon"
-          onClick={() => setIsOpen(true)}
-          aria-label="Order"
-        >
-          <IoCartOutline />
-          <span className="cart-count">{itemCount}</span>
-        </button>
       </div>
     </header>
   );
