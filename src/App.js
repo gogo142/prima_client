@@ -1,10 +1,8 @@
 import { useState, useEffect } from 'react';
 import './App.css';
 import Header from './components/Header';
-import CartPanel from './components/CartPanel';
 import CategoryTiles from './components/CategoryTiles';
 import FeaturedProducts from './components/FeaturedProducts';
-import Checkout from './components/Checkout';
 import SearchResults from './components/SearchResults';
 import CategoryPage from './components/CategoryPage';
 import ProductPage from './components/ProductPage';
@@ -96,7 +94,6 @@ function App() {
         unseen={unseen}
         showSearch={page === 'shop' || page === 'product' || page === 'category'}
       />
-      <CartPanel onCheckout={() => setPage('checkout')} />
 
       <main>
         {page === 'auth' && (
@@ -147,8 +144,6 @@ function App() {
             onLogin={openLogin}
           />
         )}
-
-        {page === 'checkout' && <Checkout onBack={() => setPage('shop')} />}
       </main>
 
       {isAdmin && (
